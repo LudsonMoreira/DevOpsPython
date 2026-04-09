@@ -1,0 +1,16 @@
+modules = ["python-base-3.13"]
+[agent]
+expertMode = true
+
+[nix]
+
+[workflows]
+
+[[workflows.workflow]]
+name = "executar"
+mode = "sequential"
+author = 35028149
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "python main.py"
